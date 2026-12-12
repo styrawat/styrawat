@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Satyam Kumar Rawat 👋</h1>
-<h3 align="center">SDE 1 @ 42Gears · iOS & macOS Systems Engineer · Problem Solver (1050+ DSA)</h3>
+<h3 align="center">SDE 1 @ 42Gears · iOS & macOS Systems Engineer · Problem Solver</h3>
 
 <p align="center">
   <a href="https://www.satyamrawat.in"><img src="https://img.shields.io/badge/Portfolio-satyamrawat.in-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
@@ -15,7 +15,7 @@
 
 - 💼 **SDE 1 at [42Gears Mobility Systems](https://www.42gears.com/)**, Bengaluru, on the Apple Development Team. I build the **SureMDM** device-management agent for iOS and macOS, which runs on **10,000+ enterprise endpoints**.
 - 🎓 **B.E. Computer Science**, Chandigarh University (2022–2026).
-- 🧠 **1050+ DSA problems** solved across LeetCode, GeeksforGeeks, CodeStudio and Codeforces. **5-Star C++** on HackerRank.
+- 🧠 **5-Star C++** on HackerRank.
 - 🌱 I'm open to **SDE-1 / Software Engineer / iOS / Backend / Full-Stack** roles.
 - 📍 Bengaluru, India. Open to relocation and remote work.
 
@@ -73,7 +73,6 @@
 
 ### 🏆 Achievements
 
-- 🥇 **1050+ DSA problems** solved (Graphs, Dynamic Programming, Trees, Recursion, Sliding Window)
 - ⭐ **5-Star (Gold) C++** on HackerRank
 
 ### 📊 GitHub Stats
