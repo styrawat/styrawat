@@ -14,7 +14,7 @@
 ### 🚀 About Me
 
 - 💼 **SDE 1 at [42Gears Mobility Systems](https://www.42gears.com/)**, Bengaluru, on the Apple Development Team. I build the **SureMDM** device-management agent for iOS and macOS, which runs on **10,000+ enterprise endpoints**.
-- 🎓 **B.E. Computer Science**, Chandigarh University (2022–2026), **CGPA 8.53**.
+- 🎓 **B.E. Computer Science**, Chandigarh University (2022–2026).
 - 🧠 **1050+ DSA problems** solved across LeetCode, GeeksforGeeks, CodeStudio and Codeforces. **5-Star C++** on HackerRank.
 - 🌱 I'm open to **SDE-1 / Software Engineer / iOS / Backend / Full-Stack** roles.
 - 📍 Bengaluru, India. Open to relocation and remote work.
@@ -75,7 +75,6 @@
 
 - 🥇 **1050+ DSA problems** solved (Graphs, Dynamic Programming, Trees, Recursion, Sliding Window)
 - ⭐ **5-Star (Gold) C++** on HackerRank
-- 🎓 **8.53 CGPA**, B.E. CSE, Chandigarh University
 
 ### 📊 GitHub Stats
 
